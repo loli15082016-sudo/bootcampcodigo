@@ -90,7 +90,7 @@ h1, h2, h3 {
 .header__logo {
   font-family: "Cormorant Garamond", serif;
   font-weight: 700;
-  font-size: 1.75rem;
+  font-size: 2rem;
   letter-spacing: 0.18em;
 }
 
@@ -253,6 +253,58 @@ h1, h2, h3 {
   font-size: 0.95rem;
 }
 
+/* COMUNIDAD / NEWSLETTER */
+.newsletter {
+  padding-bottom: 5rem;
+}
+
+.newsletter__box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 3rem 1.5rem;
+  background-color: #efeae2;
+  border-radius: 1.25rem;
+}
+
+.newsletter__title {
+  font-size: 2.25rem;
+}
+
+.newsletter__text {
+  width: min(100%, 30rem);
+  color: #5c574f;
+  font-size: 0.95rem;
+}
+
+.newsletter__form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  width: min(100%, 28rem);
+  margin-top: 0.5rem;
+}
+
+.newsletter__input {
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid #c8bfb2;
+  border-radius: 2rem;
+  background-color: #fdfbf8;
+  color: #2c2a27;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.9rem;
+  transition: border-color 0.25s ease;
+}
+
+.newsletter__input:focus {
+  outline: none;
+  border-color: #3f4a3c;
+}
+
 /* FOOTER */
 .footer {
   border-top: 1px solid #e6dfd5;
@@ -271,7 +323,7 @@ h1, h2, h3 {
 .footer__brand {
   font-family: "Cormorant Garamond", serif;
   font-weight: 700;
-  font-size: 1.5rem;
+  font-size: 2rem;
   letter-spacing: 0.18em;
 }
 
@@ -312,6 +364,16 @@ h1, h2, h3 {
   }
 
   .benefit {
+    flex: 1;
+  }
+
+  .newsletter__form {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .newsletter__input {
+    width: auto;
     flex: 1;
   }
 
